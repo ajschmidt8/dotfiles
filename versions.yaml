@@ -29,6 +29,8 @@ common:
   glab: "1.133.0"
   # renovate: packageName=golang/go extractVersion=^go(?<version>.*)$
   go: "1.27.4"
+  # renovate: packageName=herdrdev/herdr extractVersion=^v(?<version>.*)$
+  herdr: "0.9.5"
   # renovate: packageName=jqlang/jq extractVersion=^jq-(?<version>.*)$
   jq: "1.8.2"
   # renovate: packageName=derailed/k9s extractVersion=^v(?<version>.*)$
