@@ -1,20 +1,20 @@
 common:
   # renovate: packageName=FiloSottile/age extractVersion=^v(?<version>.*)$
-  age: "1.3.2"
+  age: "1.4.0"
   # renovate: packageName=aws/aws-cli
-  aws: "2.43.0"
+  aws: "2.44.8"
   # renovate: packageName=sharkdp/bat extractVersion=^v(?<version>.*)$
   bat: "0.27.0"
   # renovate: packageName=bitwarden/clients extractVersion=^cli-v(?<version>.*)$
-  bitwarden: "2026.11.1"
+  bitwarden: "2026.11.2"
   # renovate: packageName=oven-sh/bun extractVersion=^bun-v(?<version>.*)$
-  bun: "1.4.5"
+  bun: "1.5.0"
   # renovate: packageName=anthropics/claude-code extractVersion=^v(?<version>.*)$
-  claude: "2.1.333"
+  claude: "2.1.358"
   # renovate: packageName=schollz/croc extractVersion=^v(?<version>.*)$
-  croc: "11.6.7"
+  croc: "11.7.5"
   # renovate: packageName=dandavison/delta
-  delta: "0.23.0"
+  delta: "0.25.0"
   # renovate: packageName=bootandy/dust extractVersion=^v(?<version>.*)$
   dust: "1.2.8"
   # renovate: packageName=sharkdp/fd extractVersion=^v(?<version>.*)$
@@ -22,43 +22,43 @@ common:
   # renovate: packageName=antonmedv/fx
   fx: "40.0.2"
   # renovate: packageName=junegunn/fzf extractVersion=^v(?<version>.*)$
-  fzf: "0.75.0"
+  fzf: "0.77.0"
   # renovate: packageName=cli/cli extractVersion=^v(?<version>.*)$
-  gh: "2.106.0"
+  gh: "2.108.0"
   # renovate: packageName=gitlab-org/cli datasource=gitlab-tags extractVersion=^v(?<version>.*)$
-  glab: "1.133.0"
+  glab: "1.141.0"
   # renovate: packageName=golang/go extractVersion=^go(?<version>.*)$
-  go: "1.27.4"
+  go: "1.27.5"
   # renovate: packageName=herdrdev/herdr extractVersion=^v(?<version>.*)$
   herdr: "0.9.5"
   # renovate: packageName=jqlang/jq extractVersion=^jq-(?<version>.*)$
   jq: "1.8.2"
   # renovate: packageName=derailed/k9s extractVersion=^v(?<version>.*)$
-  k9s: "0.51.0"
+  k9s: "0.60.0"
   # renovate: packageName=jdx/mise extractVersion=^v(?<version>.*)$
-  mise: "2026.11.16"
+  mise: "2026.12.20"
   # renovate: packageName=neovim/neovim extractVersion=^v(?<version>.*)$
-  neovim: "0.12.6"
+  neovim: "0.13.0"
   # renovate: packageName=ryanoasis/nerd-fonts extractVersion=^v(?<version>.*)$
   nerd_fonts: "3.5.1"
   # renovate: packageName=nodejs/node extractVersion=^v(?<version>.*)$
-  node: "26.14.0"
+  node: "26.15.1"
   # renovate: packageName=JanDeDobbeleer/oh-my-posh extractVersion=^v(?<version>.*)$
   oh_my_posh: "31.9.1"
   # renovate: packageName=BurntSushi/ripgrep
   ripgrep: "16.0.0"
   # renovate: packageName=koalaman/shellcheck extractVersion=^v(?<version>.*)$
-  shellcheck: "0.11.0"
+  shellcheck: "0.12.0"
   # renovate: packageName=getsops/sops extractVersion=^v(?<version>.*)$
   sops: "3.13.3"
   # renovate: packageName=jdx/usage extractVersion=^v(?<version>.*)$
-  usage: "7.4.1"
+  usage: "7.8.0"
   # renovate: packageName=astral-sh/uv
-  uv: "0.13.10"
+  uv: "0.14.0"
   # renovate: packageName=Yubico/yubikey-manager
   ykman: "5.9.2"
   # renovate: packageName=mikefarah/yq extractVersion=^v(?<version>.*)$
-  yq: "4.54.3"
+  yq: "4.55.1"
 
 personal: {}
 
