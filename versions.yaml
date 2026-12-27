@@ -44,7 +44,7 @@ common:
   # renovate: packageName=nodejs/node extractVersion=^v(?<version>.*)$
   node: "26.15.1"
   # renovate: packageName=JanDeDobbeleer/oh-my-posh extractVersion=^v(?<version>.*)$
-  oh_my_posh: "31.9.1"
+  oh_my_posh: "33.6.1"
   # renovate: packageName=BurntSushi/ripgrep
   ripgrep: "16.0.0"
   # renovate: packageName=koalaman/shellcheck extractVersion=^v(?<version>.*)$
