@@ -52,7 +52,7 @@ common:
   # renovate: packageName=getsops/sops extractVersion=^v(?<version>.*)$
   sops: "3.13.3"
   # renovate: packageName=jdx/usage extractVersion=^v(?<version>.*)$
-  usage: "7.8.0"
+  usage: "8.0.0"
   # renovate: packageName=astral-sh/uv
   uv: "0.14.0"
   # renovate: packageName=Yubico/yubikey-manager
